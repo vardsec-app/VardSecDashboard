@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kullanıcı Dashboard</title>
+</head>
+<body>
+    <h2>Hoş geldiniz, {{ request.user.username }}</h2>
+    <p>Bu sayfada testlere katılabilir ve eğitimlere erişebilirsiniz.</p>
+    <ul>
+        <li><a href="{% url 'start_test' %}">Phishing Testine Başla</a></li>
+        <li><a href="{% url 'micro_trainings' %}">Mikro Eğitimleri Görüntüle</a></li>
+    </ul>
+</body>
+</html>
